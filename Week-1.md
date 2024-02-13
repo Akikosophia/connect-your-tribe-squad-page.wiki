@@ -15,6 +15,8 @@
 <img src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/c43e939f-5146-4154-84c3-ed014dc3227e" width="400" height="300">
 <img src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/77a21edb-c6fd-4d04-b04d-ef301c97acef" width="400" height="300">
 
+### Breakdown schets
+
 ## Woensdag 14 februari
 
 ## Donderdag 15 februari
