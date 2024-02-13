@@ -21,8 +21,9 @@ Defenition of Done
 
 
 ### Team canvas
-Ik zit in het team met Robby, Inez en Lemmuel
-<img width="541" alt="Scherm­afbeelding 2024-02-13 om 13 27 32" src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/cd67087f-f736-49e1-bfcc-af8be8af5f8d">
+
+* Ik zit in het team met Robby, Inez en Lemmuel
+<img width="500" height="400" alt="Scherm­afbeelding 2024-02-13 om 13 27 32" src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/cd67087f-f736-49e1-bfcc-af8be8af5f8d">
 
 
 ### Schetsen
