@@ -2,7 +2,28 @@
 
 ### Analyseren
 
+Als opdracht moet we weer de Squadpage ontwerpen met veel data met Json en node JS.
+
+Voor de squadpage moeten we dit maken
+* Studenten kunnen opzoeken
+* Gegevens bekijken 
+* Een student pingen
+* Een vraag kunnen stellen, of iets anders.
+
+Tijdens de les hebben we het gehad over informatie architectuur 
+Exacte en Ambigue 
+
+<img alt="Scherm­afbeelding 2024-02-13 om 13 27 50" src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/0dc43797-c8be-4be7-9708-4d98f5881b89"  width="500" height="400">
+
+Defenition of Done
+* Comment schrijven in Node js
+* Read me > express, Node js etc uitleggen
+
+
 ### Team canvas
+Ik zit in het team met Robby, Inez en Lemmuel
+<img width="541" alt="Scherm­afbeelding 2024-02-13 om 13 27 32" src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/cd67087f-f736-49e1-bfcc-af8be8af5f8d">
+
 
 ### Schetsen
 
