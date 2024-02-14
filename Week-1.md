@@ -13,7 +13,7 @@ Voor de squadpage moeten we dit maken
 Tijdens de les hebben we het gehad over informatie architectuur 
 Exacte en Ambigue 
 
-<img alt="Scherm­afbeelding 2024-02-13 om 13 27 50" src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/0dc43797-c8be-4be7-9708-4d98f5881b89"  width="500" height="400">
+<img alt="Scherm­afbeelding 2024-02-13 om 13 27 50" src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/0dc43797-c8be-4be7-9708-4d98f5881b89"  width="600" height="400">
 
 Defenition of Done
 * Comment schrijven in Node js
