@@ -2,9 +2,9 @@
 
 ### Analyseren
 
-Als opdracht moet we weer de Squadpage ontwerpen met veel data met Json en node JS.
+Als opdracht moet we weer een nieuwe Squadpage ontwerpen met veel data met Json en node JS.
 
-Voor de squadpage moeten we dit maken
+Voor de Squadpage moeten we dit maken
 * Studenten kunnen opzoeken
 * Gegevens bekijken 
 * Een student pingen
@@ -16,48 +16,57 @@ Definition of Done
 * Comment schrijven in Node js
 * In wiki > express, Node js etc uitleggen
 
+### Aantekeningen
 
-### Team canvas
+Hier zijn wat aantekeningen die ik heb gemaakt tijdens het college van Krijn
 
-Dit is ons team canvas
-* Ik zit in het team met Robby, Inez en Lemmuel
-<img width="500" height="400" alt="Scherm­afbeelding 2024-02-13 om 13 27 32" src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/cd67087f-f736-49e1-bfcc-af8be8af5f8d">
+### Ontwerpen: Schetsen
 
+Hier hebben we verschillende schetsen gemaakt voor de POST data en voor de Squadpage.
 
-### Schetsen
-
-Hier heb ik verschillende schetsen gemaakt voor de POST data en voor de Squadpage.
-
-* Bij de eerste schets heb ik bedacht dat ik als filter wil hebben voor kapsels dus hiervoor heb ik deze layout gemaakt.
-* Bij de tweede schets heb ik bedacht dat ik een soort van wie het spel wil van de squadpage.
+* Hier hebben wij schetsen gemaakt voor POST Data opdracht en daarbij hebben we ook wat aanpassingen gemaakt op de squadpage
 
 <img src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/075f4012-c788-4b53-a947-f039a2cf266f" width="400" height="300">
 <img src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/62ccf65a-4395-454b-823a-9765cf740414)" width="300" height="300">
+
+### Bouwen
+Hier heb ik een message board gemaakt
+
+Screenshot messageboard
 
 ## Dinsdag 27 februari
 
 ### Aantekeningen
 
-Hier heb ik nog meer schetsen gemaakt voor de squadpage en ook voor mobile. Ik heb meerdere schetsen gemaakt zodat ik nog op andere ideenen en layout's kon komen.
+Dit zijn de aantekeningen die heb gemaakt tijdens de college van Joost en Justus.
+
 
 <img src="" width="400" height="300">
 <img src="" width="400" height="300">
 
+### Ontwerpen: Schetsen
 
-### Schetsen
-
-* Bij de eerst schets heb ik een andere layout gemaakt en de filters in het midden geplaatst.
-* Bij de tweede schets heb ik het wie is het spel op een andere manier geschetst
-* Bij de derde schets heb ik de verschillende schetsen mobile geschetst.
+* Hier hebben we een schets gemaakt van hoe het proces verloopt van de post data die wij gaan maken en hier bij hebben we ook weer een andere schets gemaakt voor se Squadpage
 
 <img src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/5dccd59a-30e5-44f6-b15f-9be8782ed9be" width="400" height="300">
 <img src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/c8b6bd30-53ae-47f4-887a-a2dab871f2c0" width="400" height="300">
 
+### Issues
 
+Ik was begonnen met het maken van een filter maar dat was nog niet gelukt. Toen ben ik verder gegaan om de like button te maken maar dat lukte uiteindelijk ook niet daardoor kreeg ik een error en kon ik niet verder in mijn bestand. Dit ga ik de volgende dag op school vragen zodat ik dit kan oplossen.
 
 ## Woensdag 28 februari
 
-### Bewerkingen
+### Bouwen: Oplossing
+Op school heb ik hulp gevraagd aan studenten, maar ook aan mijn docenten uiteindelijk heb ik de problemen die ik had kunnen oplossen tijdens het coderen had het haakje achter de id:') waardoor de function het niet deed. En ik had mijn code niet in person.ejs bestand geplaatst maar in mijn index ejs bestand. Het was mij ook nog niet gelukt om een filter te maken maar daarvoor heb ik ook om hulp gevraagd en nu is dit ook gelukt
+
+* Post data: Like button
+<img src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/aff2e0ec-f76d-4b5e-b3d9-c251a3c56ca0" width="900" height="300">
+
+* Filter: Nickname
+
+
+### Iteratief werken
 
 ## Donderdag 29 februari
 
