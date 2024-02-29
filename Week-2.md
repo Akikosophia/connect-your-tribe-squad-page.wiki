@@ -51,14 +51,16 @@ Dit zijn de aantekeningen die heb gemaakt tijdens de college van Joost en Justus
 <img src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/5dccd59a-30e5-44f6-b15f-9be8782ed9be" width="400" height="300">
 <img src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/c8b6bd30-53ae-47f4-887a-a2dab871f2c0" width="400" height="300">
 
-### Issues
+### Testen: Issues
 
 Ik was begonnen met het maken van een filter maar dat was nog niet gelukt. Toen ben ik verder gegaan om de like button te maken maar dat lukte uiteindelijk ook niet daardoor kreeg ik een error en kon ik niet verder in mijn bestand. Dit ga ik de volgende dag op school vragen zodat ik dit kan oplossen.
 
 ## Woensdag 28 februari
 
-### Bouwen: Oplossing
+### Hulp vragen
 Op school heb ik hulp gevraagd aan studenten, maar ook aan mijn docenten uiteindelijk heb ik de problemen die ik had kunnen oplossen tijdens het coderen had het haakje achter de id:') waardoor de function het niet deed. En ik had mijn code niet in person.ejs bestand geplaatst maar in mijn index ejs bestand. Het was mij ook nog niet gelukt om een filter te maken maar daarvoor heb ik ook om hulp gevraagd en nu is dit ook gelukt
+
+### Bouwen
 
 * Post data: Like button
 <img src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/aff2e0ec-f76d-4b5e-b3d9-c251a3c56ca0" width="900" height="300">
