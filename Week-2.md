@@ -92,6 +92,7 @@ Doordat ik vast liep in mijn code en ook Inez en we daardoor ook tijd te kort kw
 ## Donderdag 29 februari
 
 Node JS, Express uitleg
+Kampvuur sessie
 
 ## Vrijdag 1 maart
 
