@@ -18,7 +18,7 @@ Definition of Done
 
 ### Aantekeningen
 
-Hier zijn wat aantekeningen die ik heb gemaakt tijdens het college van Krijn
+Hier zijn wat aantekeningen die ik heb gemaakt tijdens het college van Krijn: Posten en bewaren van data
 
 <img src="" width="400" height="300">
 <img src="" width="400" height="300">
@@ -51,7 +51,7 @@ Hier heb ik een message board gemaakt (_zonder styling_):
 
 ### Aantekeningen
 
-Dit zijn de aantekeningen die heb gemaakt tijdens de college van Joost en Justus.
+Dit zijn de aantekeningen die heb gemaakt tijdens de Practicum van Joost en Justus:
 
 <img src="" width="400" height="300">
 <img src="" width="400" height="300">
