@@ -40,6 +40,10 @@ Hier heb ik verschillende schetsen gemaakt voor de POST data en voor de Squadpag
 
 Hier heb ik nog meer schetsen gemaakt voor de squadpage en ook voor mobile. Ik heb meerdere schetsen gemaakt zodat ik nog op andere ideenen en layout's kon komen.
 
+<img src="" width="400" height="300">
+<img src="" width="400" height="300">
+
+
 ### Schetsen
 
 * Bij de eerst schets heb ik een andere layout gemaakt en de filters in het midden geplaatst.
@@ -48,7 +52,7 @@ Hier heb ik nog meer schetsen gemaakt voor de squadpage en ook voor mobile. Ik h
 
 <img src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/5dccd59a-30e5-44f6-b15f-9be8782ed9be" width="400" height="300">
 <img src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/c8b6bd30-53ae-47f4-887a-a2dab871f2c0" width="400" height="300">
-<img src="" width="400" height="300">
+
 
 
 ## Woensdag 28 februari
