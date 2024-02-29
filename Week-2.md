@@ -60,8 +60,8 @@ Dit zijn de aantekeningen die heb gemaakt tijdens de Practicum van Joost en Just
 
 * Hier hebben we een schets gemaakt van hoe het proces verloopt van de post data die wij gaan maken en hier bij hebben we ook weer een andere schets gemaakt voor se Squadpage
 
-<img src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/5dccd59a-30e5-44f6-b15f-9be8782ed9be" width="300" height="300">
-<img src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/c8b6bd30-53ae-47f4-887a-a2dab871f2c0" width="350" height="300">
+<img src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/5dccd59a-30e5-44f6-b15f-9be8782ed9be" width="400" height="300">
+<img src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/c8b6bd30-53ae-47f4-887a-a2dab871f2c0" width="400" height="300">
 
 ### Testen: Issues
 
