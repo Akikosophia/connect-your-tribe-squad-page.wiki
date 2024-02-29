@@ -51,11 +51,18 @@ Hier heb ik nog meer schetsen gemaakt voor de squadpage en ook voor mobile. Ik h
 <img src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/77a21edb-c6fd-4d04-b04d-ef301c97acef" width="400" height="300">
 <img src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/c43e939f-5146-4154-84c3-ed014dc3227e" width="400" height="300">
 
-### Breakdown schets
-
 ## Woensdag 14 februari
+
+### Integreren 
+
+<img width="835" alt="Scherm­afbeelding 2024-02-29 om 23 28 25" src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/d31314b9-cc6b-42f8-b7ee-c9ae88c3afc3">
+
 
 ## Donderdag 15 februari
 
+
+
 ## Vrijdag 16 februari
+
+
 
