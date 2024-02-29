@@ -2,13 +2,7 @@
 
 ### Analyseren
 
-Als opdracht moet we weer een nieuwe Squadpage ontwerpen met veel data met Json en node JS.
-
-Voor de Squadpage moeten we dit maken
-* Studenten kunnen opzoeken
-* Gegevens bekijken 
-* Een student pingen
-* Een vraag kunnen stellen, of iets anders.
+Als opdracht moet we weer een nieuwe Squadpage ontwerpen en leren om data te posten en te bewaren
 
 <img src=""  width="600" height="400">
 
@@ -91,8 +85,17 @@ Doordat ik vast liep in mijn code en ook Inez en we daardoor ook tijd te kort kw
 
 ## Donderdag 29 februari
 
-Node JS, Express uitleg
-Kampvuur sessie
+### Kenmerken
+
+Wat is node JS?
+
+Wat is Express?
+
+Wat doet EJS?
+
+### Kampvuur sessie
+
+
 
 ## Vrijdag 1 maart
 
