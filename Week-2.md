@@ -95,6 +95,9 @@ Wat doet EJS?
 
 ### Kampvuur sessie
 
+Hoe was de samenwerking?
+
+Het samenwerken ging goed 
 
 
 ## Vrijdag 1 maart
