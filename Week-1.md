@@ -57,12 +57,12 @@ Hier heb ik nog meer schetsen gemaakt voor de squadpage en ook voor mobile. Ik h
 
 ### index JS
 
-https://github.com/Akikosophia/connect-your-tribe-squad-page/blob/7aa8e83a54b355ee39e5cb687a1be53af99cf4ec/views/index.ejs#L1-L67
+[Voorbeeld code index](https://github.com/Akikosophia/connect-your-tribe-squad-page/blob/7aa8e83a54b355ee39e5cb687a1be53af99cf4ec/views/index.ejs#L1-L67)
 
 
 ### css 
 
-https://github.com/Akikosophia/connect-your-tribe-squad-page/blob/7aa8e83a54b355ee39e5cb687a1be53af99cf4ec/public/style.css#L1-L86
+[Voorbeeld code css](https://github.com/Akikosophia/connect-your-tribe-squad-page/blob/7aa8e83a54b355ee39e5cb687a1be53af99cf4ec/public/style.css#L1-L86)
 
 
 ### Integreren 
