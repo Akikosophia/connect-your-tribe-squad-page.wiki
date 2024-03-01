@@ -53,6 +53,18 @@ Hier heb ik nog meer schetsen gemaakt voor de squadpage en ook voor mobile. Ik h
 
 ## Woensdag 14 februari
 
+### Bouwen 
+
+### index JS
+
+https://github.com/Akikosophia/connect-your-tribe-squad-page/blob/7aa8e83a54b355ee39e5cb687a1be53af99cf4ec/views/index.ejs#L1-L67
+
+
+### css 
+
+https://github.com/Akikosophia/connect-your-tribe-squad-page/blob/7aa8e83a54b355ee39e5cb687a1be53af99cf4ec/public/style.css#L1-L86
+
+
 ### Integreren 
 
 <img width="835" alt="Scherm­afbeelding 2024-02-29 om 23 28 25" src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/d31314b9-cc6b-42f8-b7ee-c9ae88c3afc3">
