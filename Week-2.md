@@ -87,9 +87,19 @@ Doordat ik vast liep in mijn code en ook Inez en we daardoor ook tijd te kort kw
 
 ### Kenmerken
 
-Wat is node JS?
+Wat is Node js?
+
+Node.js is een open-source cross-platform JavaScript runtime environment.
+
+NodeJS is een ontwikkelomgeving die het mogelijk maakt om JavaScript te gebruiken buiten de browser, bijvoorbeeld op een server. Zo kan JavaScript worden gebruikt voor het programmeren van zowel frontend als backend.
+
+Open source houdt in dat het door iedereen mag worden gebruikt en of aangepast mag worden.
+
+Cross platform houdt in dat je het op meerdere besturingsystemen kunt gebruiken zoals: Mac en Windows.
 
 Wat is Express?
+
+
 
 Wat doet EJS?
 
