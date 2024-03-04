@@ -1,10 +1,12 @@
+🍗 🤓 🫣 😅
+
 *  Ik kan uitleggen wat Node.js is en waarvoor het gebruikt wordt
 
 *  Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt
 
-*  Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js
+*  Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js 🍗
 
-*  Ik kan met commando’s in de terminal een Node.js project stoppen en starten
+*  Ik kan met commando’s in de terminal een Node.js project stoppen en starten 
 
 *  Ik weet waarom ik mijn Node.js project regelmatig moet herstarten en kan dit uitleggen
 
@@ -21,6 +23,7 @@
 *  Ik kan uitleggen waarom de instelling express.urlencoded toegevoegd moet worden in het server.js file
  
 *  Ik kan uitleggen wat EJS doet en waarom het nodig is om met Express.js een website te maken
+
 
 *  Ik weet hoe ik data naar EJS verstuur om dit te gebruiken bij het renderen van een pagina
 
