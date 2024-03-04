@@ -1,16 +1,16 @@
 🍗 🤓 🫣 😅
 
-*  Ik kan uitleggen wat Node.js is en waarvoor het gebruikt wordt
+*  Ik kan uitleggen wat Node.js is en waarvoor het gebruikt wordt🫣 
 
-*  Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt
+*  Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt 😅
 
 *  Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js 🍗
 
-*  Ik kan met commando’s in de terminal een Node.js project stoppen en starten 
+*  Ik kan met commando’s in de terminal een Node.js project stoppen en starten 🤓
 
-*  Ik weet waarom ik mijn Node.js project regelmatig moet herstarten en kan dit uitleggen
+*  Ik weet waarom ik mijn Node.js project regelmatig moet herstarten en kan dit uitleggen 🍗
 
-*  Ik heb een strategie voor debuggen in Node.js
+*  Ik heb een strategie voor debuggen in Node.js 
 
 *  Ik kan uitleggen wat Express.js doet en waarom het nodig is om met Node.js een website te bouwen
 
