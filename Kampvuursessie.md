@@ -19,4 +19,13 @@ Wat ik de volgende keer wel zou doen is het idee verder uitwerken (in Figma). En
 Wat ik de volgende keer beter kan doen is het gelijk documenteren van mijn werk nadat ik "klaar" was met werken. 
 Ook vond ik dat we wat meer duidelijker moesten zijn met wie wat ging doen.
 
+## Feedback
 
+### Inez:
+Tip:
+
+### Akiko:
+Tip: de volgende keer het idee verder uitwerken om het duidelijker te maken voor de andere teamgenoten
+
+### Lemuel:
+Tip:
