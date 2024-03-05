@@ -24,6 +24,8 @@ Defenition of Done
 
 Dit is ons team canvas
 * Ik zit in het team met Robby, Inez en Lemmuel
+
+We hebben allemaal bij miro de team canvas ingevuld om onze regels, sterkte- en zwakte punten, doelen en verwachtingen op te schrijven zodat we als team beter zicht hebben waar we individueel staan en hoe we als een team willen staan, werken en naar toe willen werken:
 <img width="500" height="400" alt="Scherm­afbeelding 2024-02-13 om 13 27 32" src="https://github.com/Akikosophia/connect-your-tribe-squad-page/assets/144008863/cd67087f-f736-49e1-bfcc-af8be8af5f8d">
 
 
