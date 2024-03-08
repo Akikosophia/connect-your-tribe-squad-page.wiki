@@ -8,7 +8,7 @@
 
 *  Ik kan met commando’s in de terminal een Node.js project stoppen en starten 🤓
 
-*  Ik weet waarom ik mijn Node.js project regelmatig moet herstarten en kan dit uitleggen 🍗
+*  Ik weet waarom ik mijn Node.js project regelmatig moet herstarten en kan dit uitleggen 🤓
 
 *  Ik heb een strategie voor debuggen in Node.js 😅
 
