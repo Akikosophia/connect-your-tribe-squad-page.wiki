@@ -1,4 +1,4 @@
-🍗 🤓 🫣 😅
+🫣 😅 🤓 🍗
 
 *  Ik kan uitleggen wat Node.js is en waarvoor het gebruikt wordt😅
 
